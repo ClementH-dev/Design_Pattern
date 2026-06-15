@@ -1,0 +1,17 @@
+{
+  "name": "PHP Builder Pattern",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "overrideCommand": true,
+  "workspaceFolder": "/workspace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client",
+        "ms-azuretools.vscode-docker",
+        "ahmadawais.emoji-log-vscode",
+        "Gruntfuggly.todo-tree"
+      ]
+    }
+  }
+}
